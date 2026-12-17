@@ -1,8 +1,8 @@
-# AERON — Smart Climate Control (`v1.0.0-alpha.21`)
+# AERON — Smart Climate Control (`v1.0.0-alpha.22`)
 
-[🇹🇭 ภาษาไทย](#ภาษาไทย-thai) | [🇬🇧 English](#english)
+[🇹🇭 ภาษาไทย](#ภาษาไทย-thai) | [🇬🇧 English](#english) | [🐱 โดเนทค่าแมวเลีย](#สนับสนุนค่าขนมแมวเลีย-)
 
-> **รุ่นทดสอบ (Test Build):** `1.0.0-alpha.21` · สำหรับรถ BYD DiLink 3.0 (ทดสอบบน BYD Atto 3)  
+> **รุ่นทดสอบ (Test Build):** `1.0.0-alpha.22` · สำหรับรถ BYD DiLink 3.0 (ทดสอบบน BYD Atto 3)  
 > **ดาวน์โหลดเวอร์ชันล่าสุด (Download Latest):** [GitHub Releases](https://github.com/0xsacool/AERON-Releases/releases/latest)
 
 ---
@@ -10,7 +10,7 @@
 ## ภาษาไทย (Thai)
 
 ### ภาพรวม
-**AERON** เป็นแอปควบคุมระบบปรับอากาศและมุมกล้อง 360° จากปุ่มพวงมาลัยสำหรับหน้าจอรถ **BYD** ที่ออกแบบให้เปิดใช้งานได้รวดเร็ว สวยงาม และใช้งานสะดวกในชีวิตประจำวัน
+**AERON** เป็นแอปควบคุมระบบปรับอากาศและมุมกล้อง 360° จากปุ่มพวงมาลัยสำหรับหน้าจอรถ **BYD** ที่ออกแบบให้เปิดใช้งานได้รวดเร็ว สวยงาม และใช้งานสะดวกในชีวิตประจำวัน *(เปิดให้ใช้ฟรีทุกฟีเจอร์ ไม่มีโฆษณา)*
 
 - **หน้าต่างควบคุมแบบโปร่งแสง (Quick Popup):** เปิดซ้อนทับบนหน้าจอหลักหรือแผนที่นำทางได้ทันที และปิดเองอัตโนมัติเมื่อแตะพื้นที่ว่าง, ครบเวลาที่ตั้งไว้, เข้าเกียร์ถอย (`R`) / เปิดกล้อง 360°, มีสายโทรเข้า หรือเมื่อดับหน้าจอ
 - **สั่งงานแอร์ได้ครบจบในหน้าเดียว:** ปรับอุณหภูมิแยกฝั่งคนขับและผู้โดยสาร, แรงลม 1–7, `AUTO`, `A/C`, `TURBO`, `RECIRC`, ไล่ฝ้าหน้า (`FRONT`) / หลัง (`REAR`) รวมถึงสลับไปหน้าเต็มจอ (`Full View`) หรือหน้าแอร์เดิมของรถได้
@@ -27,7 +27,7 @@
 ---
 
 ### วิธีติดตั้งและเริ่มต้นใช้งาน
-1. **ติดตั้งแอป:** ดาวน์โหลดไฟล์ `AERON-Climate-1.0.0-alpha.21-release.apk` แล้วเปิดติดตั้งบนหน้าจอรถ *(หากติดตั้งเวอร์ชัน Release ก่อนหน้าอยู่แล้ว สามารถกดอัปเดตทับจากในแอปได้ทันที)*
+1. **ติดตั้งแอป:** ดาวน์โหลดไฟล์ `AERON-Climate-1.0.0-alpha.22-release.apk` แล้วเปิดติดตั้งบนหน้าจอรถ *(ผู้ใช้เวอร์ชัน `alpha.21` ขึ้นไปสามารถกดอัปเดตจากในแอปได้ทันที)*
 2. **ตั้งค่าครั้งแรก (3 ขั้นตอนง่ายๆ บนหน้าจอ):**
    - **ขั้นตอนที่ 1:** แตะเชื่อมต่อระบบแอร์ของรถ และกดอนุญาตสิทธิ์ตามที่หน้าจอรถแจ้ง
    - **ขั้นตอนที่ 2:** แตะเปิดใช้งานปุ่มพวงมาลัย (แอร์ + กล้อง 360°)
@@ -42,16 +42,35 @@
 
 ### การแก้ปัญหาเบื้องต้น
 - **สตาร์ตรถแล้วปุ่มพวงมาลัยไม่เริ่มทำงานเอง (โดยเฉพาะหลังอัปเดตแอป):** เข้า **ตั้งค่า AERON → เริ่มอัตโนมัติ (BYD)** แล้วแตะ **"เปิดหน้าเริ่มอัตโนมัติ BYD"** เพื่อเปิดสิทธิ์ให้ AERON อีกครั้ง
-- **เปิดหน้าต่างแอร์แล้วยังไม่เชื่อมต่อ:** เข้า **ตั้งค่า AERON → เปิดหน้าตั้งค่าครั้งแรกใหม่** แล้วแตะเชื่อมต่ออีกครั้ง
+- **เปิดหน้าต่างแอร์แล้วยังไม่เชื่อมต่อ:** เข้า **ตั้งค่า AERON → เปิดหน้าตั้งค่าเชื่อมต่อรถใหม่** แล้วแตะเชื่อมต่ออีกครั้ง
 - **ปุ่มพวงมาลัยไม่ตอบสนอง:** เข้า **ตั้งค่า AERON** แล้วแตะ **"เปิดใช้ปุ่มพวงมาลัย"** ใหม่อีกครั้ง
 - **ต้องการแจ้งปัญหา:** แตะที่หัวข้อ **"เกี่ยวกับ AERON"** 5 ครั้งในหน้าตั้งค่า เพื่อเปิดหน้าข้อมูลสำหรับตรวจสอบ (Diagnostics)
+
+---
+
+### สนับสนุนค่าขนมแมวเลีย 🐱
+**AERON** เปิดให้ใช้งานฟรีทุกฟีเจอร์ ไม่มีโฆษณา และไม่เก็บค่าใช้จ่าย  
+หากถูกใจและอยากสมทบทุน **ค่าขนมแมวเลีย** ให้น้อง สามารถสแกน PromptPay QR ด้านล่างตามกำลังได้เลยครับ (รองรับทุกแอปธนาคารและ TrueMoney)
+
+<table>
+  <tr>
+    <td align="center" valign="middle">
+      <img src="assets/donate-cat.jpg" alt="น้องแมวรอขนมแมวเลีย" width="240" /><br />
+      <b>ขอบคุณสำหรับค่าแมวเลียครับ 🐱</b>
+    </td>
+    <td align="center" valign="middle">
+      <img src="assets/donate-qr.jpg" alt="PromptPay QR โดเนทค่าแมวเลีย" width="260" /><br />
+      <sub>สแกนได้ทุกแอปธนาคารและ TrueMoney (ใส่ยอดตามกำลังครับ)</sub>
+    </td>
+  </tr>
+</table>
 
 ---
 
 ## English
 
 ### Overview
-**AERON** is a clean, responsive climate and 360° camera steering-wheel control app designed for **BYD** head units, making everyday adjustments fast and effortless.
+**AERON** is a clean, responsive climate and 360° camera steering-wheel control app designed for **BYD** head units, making everyday adjustments fast and effortless. *(100% free, all features unlocked, no ads.)*
 
 - **Translucent Quick Popup:** Opens smoothly over your home screen or navigation map, and automatically closes when tapping outside, after your chosen timer, when shifting into Reverse (`R`) / 360° camera, during a phone call, or when the screen turns off.
 - **Complete Climate Controls:** Independent Driver & Passenger temperature controls, Fan speed 1–7, `AUTO`, `A/C`, `TURBO`, `RECIRC`, `FRONT` / `REAR` defrost, plus quick switching to `Full View` or the original vehicle climate screen.
@@ -68,7 +87,7 @@
 ---
 
 ### Installation & Getting Started
-1. **Install the App:** Download `AERON-Climate-1.0.0-alpha.21-release.apk` and install it on your vehicle head unit. *(Users already on a previous Release build can update directly from inside the app.)*
+1. **Install the App:** Download `AERON-Climate-1.0.0-alpha.22-release.apk` and install it on your vehicle head unit. *(Users on `alpha.21` or newer can update directly from inside the app.)*
 2. **First-Time Setup (3 Simple Steps):**
    - **Step 1:** Tap to connect to the vehicle climate system and grant the prompt shown on screen.
    - **Step 2:** Tap to enable steering wheel controls (Climate + 360° Camera).
@@ -89,6 +108,11 @@
 
 ---
 
+### Support (Cat Treats 🐱)
+AERON is completely free with all features unlocked. If you enjoy using it and would like to buy some cat treats for the developer's cat, voluntary PromptPay donations are welcome via the QR code above or inside **Settings → Support**.
+
+---
+
 ### Verification
-- **File:** `AERON-Climate-1.0.0-alpha.21-release.apk`
-- **APK SHA-256:** `78E24F34227D05F0965594B61EBEDD099609F6D29E5FA58EDC8A5855B47B267F`
+- **File:** `AERON-Climate-1.0.0-alpha.22-release.apk`
+- **APK SHA-256:** `F62F2C6EE00DAC32A68CAD58E35E2678861EB1EA6605BA16B1055A102E1DC558`
