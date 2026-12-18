@@ -1,6 +1,6 @@
 # AERON — Smart Climate Control (`v1.0.0-alpha.23`)
 
-[🇹🇭 ภาษาไทย](#ภาษาไทย-thai) | [🇬🇧 English](#english) | [🐱 โดเนทค่าแมวเลีย](#สนับสนุนค่าขนมแมวเลีย-)
+[🇹🇭 ภาษาไทย](#ภาษาไทย-thai) | [🇬🇧 English](#english)
 
 > **รุ่นทดสอบ (Test Build):** `1.0.0-alpha.23` · สำหรับรถ BYD DiLink 3.0 (ทดสอบบน BYD Atto 3)  
 > **ดาวน์โหลดเวอร์ชันล่าสุด (Download Latest):** [GitHub Releases](https://github.com/0xsacool/AERON-Releases/releases/latest)
@@ -48,25 +48,6 @@
 
 ---
 
-### สนับสนุนค่าขนมแมวเลีย 🐱
-**AERON** เปิดให้ใช้งานฟรีทุกฟีเจอร์ ไม่มีโฆษณา และไม่เก็บค่าใช้จ่าย  
-หากถูกใจและอยากสมทบทุน **ค่าขนมแมวเลีย** ให้น้อง สามารถสแกน PromptPay QR ด้านล่างตามกำลังได้เลยครับ (รองรับทุกแอปธนาคารและ TrueMoney)
-
-<table>
-  <tr>
-    <td align="center" valign="middle">
-      <img src="assets/donate-cat.jpg" alt="น้องแมวรอขนมแมวเลีย" width="240" /><br />
-      <b>ขอบคุณสำหรับค่าแมวเลียครับ 🐱</b>
-    </td>
-    <td align="center" valign="middle">
-      <img src="assets/donate-qr.jpg" alt="PromptPay QR โดเนทค่าแมวเลีย" width="260" /><br />
-      <sub>สแกนได้ทุกแอปธนาคารและ TrueMoney (ใส่ยอดตามกำลังครับ)</sub>
-    </td>
-  </tr>
-</table>
-
----
-
 ## English
 
 ### Overview
@@ -105,11 +86,6 @@
 - **Climate controls not connected:** Open the setup screen from Settings and tap reconnect.
 - **Steering wheel buttons not responding:** Open **AERON Settings** and tap enable steering wheel controls again.
 - **Reporting an issue:** Tap **About AERON** 5 times in Settings to reveal the Diagnostics screen.
-
----
-
-### Support (Cat Treats 🐱)
-AERON is completely free with all features unlocked. If you enjoy using it and would like to buy some cat treats for the developer's cat, voluntary PromptPay donations are welcome via the QR code above or inside **Settings → Support**.
 
 ---
 
