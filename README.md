@@ -1,8 +1,8 @@
-# AERON — Smart Climate Control (`v1.0.0-alpha.23`)
+# AERON — Smart Climate Control (`v1.0.0-alpha.24`)
 
 [🇹🇭 ภาษาไทย](#ภาษาไทย-thai) | [🇬🇧 English](#english)
 
-> **รุ่นทดสอบ (Test Build):** `1.0.0-alpha.23` · สำหรับรถ BYD DiLink 3.0 (ทดสอบบน BYD Atto 3)  
+> **รุ่นทดสอบ (Test Build):** `1.0.0-alpha.24` · สำหรับรถ BYD DiLink 3.0 (ทดสอบบน BYD Atto 3)  
 > **ดาวน์โหลดเวอร์ชันล่าสุด (Download Latest):** [GitHub Releases](https://github.com/0xsacool/AERON-Releases/releases/latest)
 
 ---
@@ -27,7 +27,7 @@
 ---
 
 ### วิธีติดตั้งและเริ่มต้นใช้งาน
-1. **ติดตั้งแอป:** ดาวน์โหลดไฟล์ `AERON-Climate-1.0.0-alpha.23-release.apk` แล้วเปิดติดตั้งบนหน้าจอรถ *(ผู้ใช้เวอร์ชัน `alpha.21` ขึ้นไปสามารถกดอัปเดตจากในแอปได้ทันที)*
+1. **ติดตั้งแอป:** ดาวน์โหลดไฟล์ `AERON-Climate-1.0.0-alpha.24-release.apk` แล้วเปิดติดตั้งบนหน้าจอรถ *(ผู้ใช้เวอร์ชัน `alpha.21` ขึ้นไปสามารถกดอัปเดตจากในแอปได้ทันที)*
 2. **ตั้งค่าครั้งแรก (3 ขั้นตอนง่ายๆ บนหน้าจอ):**
    - **ขั้นตอนที่ 1:** แตะเชื่อมต่อระบบแอร์ของรถ และกดอนุญาตสิทธิ์ตามที่หน้าจอรถแจ้ง
    - **ขั้นตอนที่ 2:** แตะเปิดใช้งานปุ่มพวงมาลัย (แอร์ + กล้อง 360°)
@@ -68,7 +68,7 @@
 ---
 
 ### Installation & Getting Started
-1. **Install the App:** Download `AERON-Climate-1.0.0-alpha.23-release.apk` and install it on your vehicle head unit. *(Users on `alpha.21` or newer can update directly from inside the app.)*
+1. **Install the App:** Download `AERON-Climate-1.0.0-alpha.24-release.apk` and install it on your vehicle head unit. *(Users on `alpha.21` or newer can update directly from inside the app.)*
 2. **First-Time Setup (3 Simple Steps):**
    - **Step 1:** Tap to connect to the vehicle climate system and grant the prompt shown on screen.
    - **Step 2:** Tap to enable steering wheel controls (Climate + 360° Camera).
@@ -90,5 +90,5 @@
 ---
 
 ### Verification
-- **File:** `AERON-Climate-1.0.0-alpha.23-release.apk`
-- **APK SHA-256:** `B3DA26218ACD7CF730978239D0895FD65C62582D532F36D45DE44AB8D40E4517`
+- **File:** `AERON-Climate-1.0.0-alpha.24-release.apk`
+- **APK SHA-256:** `590AA4EF7043B0E8EF3B74608C02129FC021D5F88C653602D8F1E98447075C5F`
